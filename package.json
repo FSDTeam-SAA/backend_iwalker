@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon",
-    "start": "node dist/server.js",
-    "build": "tsc"
+    "dev": "node init && nodemon",
+    "start": "node init && node dist/server.js",
+    "build": "node init && tsc"
   },
   "keywords": [],
   "author": "",
@@ -20,7 +20,7 @@
     "express": "^5.1.0",
     "jsonwebtoken": "^9.0.2",
     "mongoose": "^8.15.1",
-    "multer": "^2.0.1",
+    "multer": "^2.3.0",
     "node-cron": "^4.1.0",
     "node-fetch": "^3.3.2",
     "nodemailer": "^7.0.3",
